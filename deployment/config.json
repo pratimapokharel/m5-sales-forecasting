@@ -1,0 +1,41 @@
+{
+    "feature_cols": [
+        "store_id",
+        "item_id",
+        "dept_id",
+        "cat_id",
+        "state_id",
+        "history_1",
+        "history_2",
+        "history_4",
+        "history_8",
+        "history_12",
+        "history_52",
+        "horizon",
+        "target_has_event",
+        "target_month",
+        "target_year",
+        "target_week_of_year"
+    ],
+    "cat_cols": [
+        "store_id",
+        "item_id",
+        "dept_id",
+        "cat_id",
+        "state_id"
+    ],
+    "forecast_horizons": [
+        1,
+        2,
+        3,
+        4
+    ],
+    "historical_lags": [
+        1,
+        2,
+        4,
+        8,
+        12,
+        52
+    ]
+}
